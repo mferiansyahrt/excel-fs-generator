@@ -235,6 +235,6 @@ if __name__ == "__main__":
         district="Kecamatan Ciwidey",
         subdistrict="Kelurahan Panundaan",
         use_dummy=False,
-        provider_sdk = "openai"
+        provider_sdk = "claude"
     ))
     print(res)
